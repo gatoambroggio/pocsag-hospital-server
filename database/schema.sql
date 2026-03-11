@@ -1,0 +1,20 @@
+CREATE TABLE capcodes(
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(100),
+capcode INT
+);
+
+CREATE TABLE queue(
+id INT AUTO_INCREMENT PRIMARY KEY,
+capcode INT,
+message TEXT,
+priority INT,
+status VARCHAR(20)
+);
+
+CREATE TABLE logs(
+id INT AUTO_INCREMENT PRIMARY KEY,
+capcode INT,
+message TEXT,
+sent DATETIME
+);
